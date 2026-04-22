@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videography | Colby Dohnalik</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">COLBY <span>DOHNALIK</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="photography.html">Photography</a></li>
+            <li><a href="videography.html" class="active">Video</a></li>
+            <li><a href="about.html">About/Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="video-viewer-container">
+        <div class="gallery-header">
+            <h1>Video <span class="highlight">Showcase</span></h1>
+        </div>
+
+        <!-- The Big Window Player -->
+        <div class="main-player">
+            <video id="videoPlayer" controls poster="thumb-main.jpg">
+                <source src="reel2024.mp4" type="video/mp4">
+            </video>
+            <div class="player-info">
+                <h2 id="videoTitle">Video Highlights</h2>
+            </div>
+        </div>
+
+        <!-- Thumbnail Selection to "Flip" through -->
+        <div class="video-thumbnails">
+            <button onclick="changeVideo('flags.mp4', 'Color Grading')">
+                <img src="thumb1.jpg" alt="Color Grading">
+            </button>
+            <button onclick="changeVideo('rain.mp4', 'Cinematography')">
+                <img src="thumb2.jpg" alt="Cinematography">
+            </button>
+            <button onclick="changeVideo('liminal.mp4', 'Short Film Snippet')">
+                <img src="thumb3.jpg" alt="Short Film">
+            </button>
+        </div>
+    </section>
+
+    <!-- Social Links Section -->
+    <section class="social-links-section">
+        <h2 class="section-title">Outside <span class="highlight">Links</span></h2>
+        <div class="social-grid">
+            <a href="https://youtu.be/x0tlp1aFICk?si=WfXn57qU9ATeQF21" class="social-card youtube">Wake (Short Film)</a>
+            <a href="https://youtu.be/nrGOba-9oyA?si=hYtGs_dxbjXcltHR" class="social-card youtube">Travel Compilation</a>
+            <a href="https://www.instagram.com/reel/DO_b4aPDwpc/?igsh=MXJ4ZTR0Z3hhMWJucA==
+" class="social-card instagram">Church Retreat Highlights</a>
+            <a href="https://www.instagram.com/reel/DTp6WrED72J/?igsh=MWVhMGVwdjY4emZ1" class="social-card instagram">BTS Assistant</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Colby Dohnalik. All rights reserved.</p>
+    </footer>
+
+    <!-- Simple Script to change the big video -->
+    <script>
+        function changeVideo(src, title) {
+            const video = document.getElementById('videoPlayer');
+            const videoTitle = document.getElementById('videoTitle');
+            video.src = src;
+            videoTitle.innerText = title;
+            video.play();
+        }
+    </script>
+
+</body>
+</html>
